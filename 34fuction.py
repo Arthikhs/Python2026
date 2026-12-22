@@ -1,3 +1,5 @@
-def function_name():
-    # Function body
-    statements
+def greet():
+    print("Hello, World!")
+
+# Calling the function
+greet()
