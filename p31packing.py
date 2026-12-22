@@ -13,3 +13,8 @@ def add(*args):
     print(sum(args))
 
 add(10, 20, 30, 40)
+#dirtionary argument apcking using **kwargs
+def student(**kwargs):
+    print(kwargs)
+
+student(name="Arthik", age=22, course="Java")
