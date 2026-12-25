@@ -12,5 +12,3 @@ def make_sound(animal):
 d = Dog()
 c = Cat()
 
-make_sound(d)
-make_sound(c)
