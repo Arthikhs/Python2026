@@ -1,0 +1,9 @@
+def get_numbers():
+    yield 10
+    yield 20
+    yield 30
+
+numbers = get_numbers()
+
+for num in numbers:
+    print(num)
