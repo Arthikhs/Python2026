@@ -1,5 +1,4 @@
-String = "abhi"
-reversetext = "Python"
+text = "Python"
 reversed_string = ""
 
 for char in text:
