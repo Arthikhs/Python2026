@@ -7,3 +7,11 @@ while n > 0:
     n = n // 10
 
 print("Sum of digits:", total)
+
+n = 1234
+total = 0
+
+for digit in str(n):
+    total += int(digit)
+
+print("Sum of digits:", total)
