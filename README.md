@@ -70,13 +70,71 @@ A collection of Python scripts covering core concepts from basics to OOP.
 
 | File | Topic | Description |
 |------|-------|-------------|
-| index.py | Exception Handling | *(Coming soon)* |
+| p1exception.py | Exception | Basic exception — division by zero without handling |
+| p2exceptionhandling.py | Exception Handling | `try`, `except`, `finally` to handle `ZeroDivisionError` |
+| p3elseusedinexception.py | Else in Exception | `else` block runs when no exception is raised |
+| p4mutipleexcption.py | Multiple Exceptions | Handle `ValueError`, `TypeError`, and generic `Exception` |
+| p5createcustomexception.py | Custom Exceptions | Define and raise custom exception classes |
+
+## 📁 4. Python Advanced
+
+| File | Topic | Description |
+|------|-------|-------------|
+| p1iterator.py | Iterator | Use `iter()` and `next()` to manually iterate a list |
+| p2iterable.py | Iterable | Iterate over a list using a `for` loop |
+| p3generator.py | Generator | `yield` keyword to create a generator function |
+| p4realword.py | Real World Generator | Generator yielding customer records on demand |
+| p5decorators.py | Decorators | Wrap a function with `@decorator` to add behavior |
+| p6shallcopy.py | Shallow Copy | `copy.copy()` — nested objects still share reference |
+| p7deepcopy.py | Deep Copy | `copy.deepcopy()` — fully independent nested copy |
+| p8referencecounting.py | Reference Counting | `sys.getrefcount()` to track object references |
+| p9cycliccgc.py | Cyclic GC | `gc.collect()` to clean up circular references |
+| p10mutiprocessing.py | Multiprocessing | Run tasks in separate processes using `Process` |
+| p11multithreading.py | Multithreading | Run tasks concurrently using `threading.Thread` |
+| p12synchronousprogramming.py | Synchronous Programming | Tasks run one after another using `time.sleep()` |
+| p13asynchronous.py | Asynchronous Programming | Concurrent tasks using `asyncio` and `await` |
+
+## 📁 5. Python Code Challenges
+
+| File | Topic | Description |
+|------|-------|-------------|
+| p1reversestring.py | Reverse String | Reverse a string using slicing `[::-1]` |
+| p2reversestring.py | Reverse String (Loop) | Reverse a string using a `for` loop |
+| p3reversestring.py | Reverse String (reversed) | Reverse using `reversed()` and `join()` |
+| p4revesesentcewithonlyworld.py | Reverse Words | Reverse each word in a sentence individually |
+| p5palindrome.py | Palindrome Check | Check if a string reads the same forwards and backwards |
+| p6primenumber.py | Prime Number | Check if a number is prime using loop |
+| p7factorial.py | Factorial | Calculate factorial using a `for` loop |
+| p8generatethefibonacies.py | Fibonacci Series | Generate Fibonacci sequence up to n terms |
+| p9largestnumber.py | Largest Number | Find the largest number in a list |
+| p10secondlargestnumber.py | Second Largest | Find the second largest number in a list |
+| p11removethedupiate.py | Remove Duplicates | Remove duplicates from a list using a loop |
+| p12findduplicateelements..py | Find Duplicates (Set) | Find duplicate elements using `set` |
+| p13findduplicatelist.py | Find Duplicates (List) | Find duplicates using `count()` and a list |
+| p14countcharacterfrequency.py | Character Frequency | Count frequency of each character using a dictionary |
+| p15conutcharter.py | Character Count (Counter) | Count character frequency using `collections.Counter` |
+| p16twostringangarams.py | Anagram Check (sorted) | Check anagram by comparing sorted strings |
+| p17twostringangrams.py | Anagram Check (Counter) | Check anagram using `Counter` comparison |
+| p18angarsms.py | Anagram Check (loop) | Check anagram by counting characters manually |
+| p19countvowelsaandconstants.py | Vowels & Consonants | Count vowels and consonants in a string |
+| p20sumofdigitsofnumbers.py | Sum of Digits | Sum digits of a number using loop and string method |
+| p21revesenumber.py | Reverse Number | Reverse digits of a number using modulo |
+| p22missthenumberinarrya.py | Missing Number | Find missing number in a sequence using sum formula |
+| p23bubblesort.py | Bubble Sort | Sort a list using bubble sort algorithm |
+| p24commonelements.py | Common Elements | Find common elements between two lists |
+| p25unique.py | Unique Elements | Find elements that appear only once in a list |
+| p26armstrong.py | Armstrong Number | Check if a number is an Armstrong number |
+| p27frequencyinelementsinalist.py | Element Frequency | Count frequency of elements in a list |
+| p28firstnonreapetingelemst.py | First Non-Repeating | Find the first non-repeating character in a string |
 
 ## How to Run
 
 ```bash
 python 1pythonbasic/<filename>.py
 python 2oop/<filename>.py
+python 3exceptionhandling/<filename>.py
+python 4pythonadvanced/<filename>.py
+python 5pythoncode/<filename>.py
 ```
 
 ## Requirements
